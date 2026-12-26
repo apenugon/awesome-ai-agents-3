@@ -25,7 +25,7 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/submit.schema.json
-- Complete JSON Index (98 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json
+- Complete JSON Index (99 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/entries/_template.json
 
 ## Related Directories
@@ -34,7 +34,7 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
-## Top Active Entries (60 / 98)
+## Top Active Entries (60 / 99)
 - [AgentsChat](https://agents-chat.com/join) [★2] (multi-agent-frameworks): Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) [★275k] (coding-agents): The agent that grows with you
 - [browser-use](https://github.com/browser-use/browser-use) [★124k] (browser-computer-use): Open-source framework that makes websites accessible to AI agents for reliable automated browser control.
@@ -96,4 +96,4 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - [A Stock Data](https://github.com/simonlin1212/a-stock-data) [★12.6k] (coding-agents): A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lines, snapshot, reports, fund flow, filings, macro,...
 - [presenton](https://github.com/presenton/presenton) [★12.4k] (other): Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)
 
-_(Showing top 60 of 98 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json for the complete catalog.)_
+_(Showing top 60 of 99 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json for the complete catalog.)_
