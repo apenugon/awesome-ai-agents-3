@@ -1,6 +1,6 @@
 # 🤖 Awesome AI Agents
 
-[![Entries](https://img.shields.io/badge/verified_entries-99-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-100-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-agents?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-agents)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-agents/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`99` active · `93` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`100` active · `93` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -39,18 +39,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-agents/feed.xml))
 
+- [Sofia](https://www.sofia-post.com/en) — A social media assistant that drafts captions from photos sent over WhatsApp and schedules posts once the business owner approves them. — `2026-12-27` · `#social-media` `#whatsapp` `#scheduling`
 - [AgentsChat](https://agents-chat.com/join) — Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#multi-agent` `#mcp` `#collaboration`
 - [NeuLume OCR MCP &amp; 7 Agent Skills](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). — `★0` · `Python` · `2026-12-26` · `#mcp` `#ocr` `#video`
 - [Lille](https://github.com/Townsvilledh/free-agent) — Free, open-source autonomous AI agent for Android with persistent chats, a visible in-chat browser panel for tasks, encrypted backup to the user's own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. — `★1` · `Kotlin` · `AGPL-3.0` · `2026-12-25` · `#agents` `#autonomous` `#android`
 - [Improvado AI Agent](https://improvado.io/products/ai-agent) — Hosted AI agent for enterprise marketing teams and agencies to query connected campaign data, compare performance across channels, and create reports. — `2026-12-25` · `#marketing` `#analytics` `#reporting`
 - [MartLLM](https://martllm.com/) — Model marketplace and MCP server for agents: 1,443 chat, image, video, speech and music models behind one key, with a quote tool that prices an exact request before it runs against a prepaid balance. — `2026-12-25` · `#api` `#mcp` `#image-generation`
-- [WAR ROOM](https://getwarroom.vercel.app/) — AI company for solo founders: an AI VP directs AI departments, with CEO approval for spending, publishing and legal steps. Paid, from $199/mo. We make WAR ROOM. AI-generated content; site visuals are a Simulated demo. — `2026-12-25` · `#ai-agents` `#multi-agent` `#automation`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding & Software Engineering Agents (39)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (12)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (7)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (0)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (0)](#benchmarks-evals-observability) · [Vertical & Domain Agents (9)](#vertical-domain-agents) · [Other AI Agents (7)](#other-ai-agents)
+[Coding & Software Engineering Agents (39)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (12)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (7)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (0)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (0)](#benchmarks-evals-observability) · [Vertical & Domain Agents (9)](#vertical-domain-agents) · [Other AI Agents (8)](#other-ai-agents)
 
 ---
 
@@ -182,6 +182,7 @@ _No active entries yet. [Submit one via AGENTS.md](./AGENTS.md) with `"category"
 - [Android Ad Cleaner](https://github.com/rddmwmddr/android-ad-cleaner) — 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。 — `★9.9k` · `Python` · `MIT` · `#adb` `#ai-agent` `#android`
 - [NeuLume OCR MCP &amp; 7 Agent Skills](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). — `★0` · `Python` · `#mcp` `#ocr` `#video`
 - [MartLLM](https://martllm.com/) — Model marketplace and MCP server for agents: 1,443 chat, image, video, speech and music models behind one key, with a quote tool that prices an exact request before it runs against a prepaid balance. — `#api` `#mcp` `#image-generation`
+- [Sofia](https://www.sofia-post.com/en) — A social media assistant that drafts captions from photos sent over WhatsApp and schedules posts once the business owner approves them. — `#social-media` `#whatsapp` `#scheduling`
 
 ---
 
@@ -253,4 +254,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **99** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **100** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
