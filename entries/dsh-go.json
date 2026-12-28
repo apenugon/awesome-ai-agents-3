@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/ccch1mneyyy/dsh-Go",
   "license": "AGPL-3.0",
-  "stars": 68137,
+  "stars": 82790,
   "language": "Dart",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 68137,
+  "stars_delta_7d": 14653,
+  "checked_at": "2026-12-28"
 }

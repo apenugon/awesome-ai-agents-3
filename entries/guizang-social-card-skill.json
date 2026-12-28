@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/op7418/guizang-social-card-skill",
   "license": "AGPL-3.0",
-  "stars": 8600,
+  "stars": 8690,
   "language": "HTML",
   "pushed_at": "2026-10-30",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 8600,
+  "stars_delta_7d": 90,
+  "checked_at": "2026-12-28"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/HKUDS/Vibe-Trading",
   "license": "MIT",
-  "stars": 40282,
+  "stars": 44478,
   "language": "Python",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 40282,
+  "stars_delta_7d": 4196,
+  "checked_at": "2026-12-28"
 }

@@ -10,11 +10,14 @@
     "film-production"
   ],
   "github": "https://github.com/waooAI/waoowaoo",
-  "stars": 15120,
+  "stars": 15142,
   "language": "TypeScript",
   "pushed_at": "2026-09-21",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 15120,
+  "stars_delta_7d": 22,
+  "checked_at": "2026-12-28"
 }

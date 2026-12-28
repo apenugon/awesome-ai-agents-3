@@ -10,11 +10,14 @@
     "anthropic"
   ],
   "github": "https://github.com/NousResearch/hermes-agent",
-  "stars": 275056,
+  "stars": 276827,
   "language": "Python",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 275056,
+  "stars_delta_7d": 1771,
+  "checked_at": "2026-12-28"
 }

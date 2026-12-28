@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/simonlin1212/a-stock-data",
   "license": "Apache-2.0",
-  "stars": 12638,
+  "stars": 12849,
   "language": "Python",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-26",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 12638,
+  "stars_delta_7d": 211,
+  "checked_at": "2026-12-28"
 }

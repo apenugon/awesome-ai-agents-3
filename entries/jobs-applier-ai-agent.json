@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
   "license": "MIT",
-  "stars": 32910,
-  "language": "Python",
-  "pushed_at": "2026-12-10",
+  "stars": 32965,
+  "language": "Rust",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 32910,
+  "stars_delta_7d": 55,
+  "checked_at": "2026-12-28"
 }

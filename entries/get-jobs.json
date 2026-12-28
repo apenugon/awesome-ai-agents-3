@@ -10,11 +10,14 @@
     "ai-analysis"
   ],
   "github": "https://github.com/loks666/get_jobs",
-  "stars": 10279,
+  "stars": 10376,
   "language": "JavaScript",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-23",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 10279,
+  "stars_delta_7d": 97,
+  "checked_at": "2026-12-28"
 }

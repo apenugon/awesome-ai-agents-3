@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/browser-use/browser-harness",
   "license": "MIT",
-  "stars": 19552,
+  "stars": 19601,
   "language": "Python",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-26",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 19552,
+  "stars_delta_7d": 49,
+  "checked_at": "2026-12-28"
 }

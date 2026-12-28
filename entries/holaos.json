@@ -10,11 +10,14 @@
     "agentic"
   ],
   "github": "https://github.com/holaboss-ai/holaOS",
-  "stars": 11256,
+  "stars": 11260,
   "language": "TypeScript",
   "pushed_at": "2026-11-21",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 11256,
+  "stars_delta_7d": 4,
+  "checked_at": "2026-12-28"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/droidrun/mobilerun",
   "license": "MIT",
-  "stars": 10431,
+  "stars": 10530,
   "language": "Python",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-26",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 10431,
+  "stars_delta_7d": 99,
+  "checked_at": "2026-12-28"
 }
