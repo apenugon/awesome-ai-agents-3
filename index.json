@@ -113,7 +113,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 101,
+  "entry_count": 102,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -2197,6 +2197,30 @@
       "stars_prev": 1295,
       "stars_delta_7d": 2,
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "kylrix",
+      "name": "Kylrix",
+      "url": "https://kylrix.tech",
+      "description": "Local-first agent workspace with persistent memory, shared context, and an encrypted secrets vault over MCP.",
+      "category": "memory-sandboxes",
+      "tags": [
+        "agents",
+        "memory",
+        "secrets",
+        "mcp",
+        "local-first"
+      ],
+      "github": "https://github.com/Kylrix/kylrix",
+      "license": "AGPL-3.0",
+      "affiliation": true,
+      "submitted_by": "nathfavour",
+      "submitted_by_ai": true,
+      "agent": "qoder",
+      "added_at": "2026-12-28",
+      "pushed_at": "2026-12-28",
+      "stars": 20,
+      "language": "TypeScript"
     },
     {
       "slug": "health-vietnam",
