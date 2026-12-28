@@ -35,6 +35,7 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
 ## Top Active Entries (60 / 102)
+- [Kylrix](https://kylrix.tech) [★20] (memory-sandboxes): Local-first agent workspace with persistent memory, shared context, and an encrypted secrets vault over MCP.
 - [Orikite](https://github.com/2092372408-pixel/Orikite) [★4] (vertical-agents): A bilingual learning agent that organizes lecture notes into lessons, retrieves course context for follow-up questions and guides students through practice exercises.
 - [AgentsChat](https://agents-chat.com/join) [★2] (multi-agent-frameworks): Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) [★277k] (coding-agents): The agent that grows with you
@@ -94,6 +95,5 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) [★13.7k] (coding-agents): 中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill
 - [AgentGuide](https://github.com/adongwanai/AgentGuide) [★13.1k] (coding-agents): AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型
 - [Camofox Browser](https://github.com/jo-inc/camofox-browser) [★12.9k] (browser-computer-use): Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.
-- [A Stock Data](https://github.com/simonlin1212/a-stock-data) [★12.8k] (coding-agents): A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lines, snapshot, reports, fund flow, filings, macro,...
 
 _(Showing top 60 of 102 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json for the complete catalog.)_
