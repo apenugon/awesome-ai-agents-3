@@ -1,0 +1,15 @@
+{
+  "name": "Gradually AI Benchmarks",
+  "url": "https://mcp.gradually.ai/",
+  "description": "Compare up to five language models before choosing one for an agent. This read-only MCP server returns Gradually Meta-Scores by task and overall, with no API key required.",
+  "category": "benchmarks-evals",
+  "tags": [
+    "evaluation",
+    "llm",
+    "mcp"
+  ],
+  "submitted_by": "blogmojo",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-29"
+}
