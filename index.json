@@ -113,8 +113,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 103,
-  "updated_at": "2026-12-28",
+  "entry_count": 104,
+  "updated_at": "2026-12-29",
   "entries": [
     {
       "slug": "hermes-agent",
@@ -2393,6 +2393,27 @@
       "stars": 0,
       "license": "MIT",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "neomundi-agentic-metrology",
+      "name": "NeoMundi Agentic Metrology",
+      "url": "https://github.com/neomundi-io/n8n-nodes-neomundi",
+      "description": "Compare recorded n8n mission steps and inspect their model observations across repeated runs.",
+      "category": "benchmarks-evals",
+      "tags": [
+        "n8n",
+        "observability",
+        "evaluation"
+      ],
+      "github": "https://github.com/neomundi-io/n8n-nodes-neomundi",
+      "license": "MIT",
+      "submitted_by": "Neomundi-Labs",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-12-29",
+      "stars": 0,
+      "language": "TypeScript"
     },
     {
       "slug": "neulume-ocr-mcp-7-agent-skills",

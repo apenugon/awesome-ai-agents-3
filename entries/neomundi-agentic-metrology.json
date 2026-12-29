@@ -1,0 +1,20 @@
+{
+  "name": "NeoMundi Agentic Metrology",
+  "url": "https://github.com/neomundi-io/n8n-nodes-neomundi",
+  "description": "Compare recorded n8n mission steps and inspect their model observations across repeated runs.",
+  "category": "benchmarks-evals",
+  "tags": [
+    "n8n",
+    "observability",
+    "evaluation"
+  ],
+  "github": "https://github.com/neomundi-io/n8n-nodes-neomundi",
+  "license": "MIT",
+  "submitted_by": "Neomundi-Labs",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-29",
+  "pushed_at": "2026-12-29",
+  "stars": 0,
+  "language": "TypeScript"
+}
