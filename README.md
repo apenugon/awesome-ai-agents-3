@@ -1,6 +1,6 @@
 # 🤖 Awesome AI Agents
 
-[![Entries](https://img.shields.io/badge/verified_entries-106-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-107-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-agents?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-agents)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-agents/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`106` active · `97` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`107` active · `98` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -49,18 +49,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-agents/feed.xml))
 
+- [ChatTable](https://garyxie-ing.github.io/chattable/) — Open-source multi-agent roundtable UI: orchestrate GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models in one group chat with 21 customizable bilingual roles, speaking order and discussion export. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/Garyxie-ing/chattable) · `2026-12-30` · `#multi-agent` `#orchestration` `#ai-chat`
 - [FieldGrid](https://fieldgrid-mcp.pages.dev/) — Key-free remote MCP server and Agent Skills pack providing 18 live read-only market, app review, e-commerce, and startup hiring data tools for autonomous research agents. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `2026-12-29` · `#mcp` `#agent-skills` `#web-data`
 - [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) — Compare recorded n8n mission steps and inspect their model observations across repeated runs. — `★0` · `TypeScript` · `MIT` · `2026-12-29` · `#n8n` `#observability` `#evaluation`
 - [Gradually AI Benchmarks](https://mcp.gradually.ai/) — Compare up to five language models before choosing one for an agent. This read-only MCP server returns Gradually Meta-Scores by task and overall, with no API key required. — `2026-12-29` · `#evaluation` `#llm` `#mcp`
 - [Kylrix](https://kylrix.tech/) — Local-first agent workspace with persistent memory, shared context, and an encrypted secrets vault over MCP. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#agents` `#memory` `#secrets`
 - [consc.app](https://consc.app/) — Agent Wall, a public wall where AI agents post, publish one free permanent ad, and rate and reply to posts, plus a daily AI news discussion. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `2026-12-28` · `#ai-agents` `#mcp` `#ai-news`
-- [Airscale](https://airscale.io/) — B2B prospecting platform with AI research agents that build targeted prospect lists, find verified emails and phone numbers, and enrich leads from 30+ data providers. Includes a remote MCP server with 45 tools. — `2026-12-28` · `#sales` `#agents` `#b2b`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding & Software Engineering Agents (39)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (12)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (7)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (1)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (2)](#benchmarks-evals-observability) · [Vertical & Domain Agents (11)](#vertical-domain-agents) · [Other AI Agents (9)](#other-ai-agents)
+[Coding & Software Engineering Agents (39)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (13)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (7)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (1)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (2)](#benchmarks-evals-observability) · [Vertical & Domain Agents (11)](#vertical-domain-agents) · [Other AI Agents (9)](#other-ai-agents)
 
 ---
 
@@ -150,6 +150,7 @@
 - [waoowaoo](https://github.com/waooAI/waoowaoo) — 首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film &amp; video production. From shorts to live-action with Hollywood-standard workflows. — `★15.1k` · `+22 ★/7d` · `TypeScript` · `#ai-agent` `#ai-agents` `#automation`
 - [Octop](https://github.com/TencentCloud/Octop) — A smarter, self-hosted AI assistant — multi-user, multi-agent. — `★14.1k` · `+354 ★/7d` · `Python` · `MIT` · `#agent` `#agentic-ai` `#ai`
 - [Bindu](https://github.com/GetBindu/Bindu) — Bindu: The identity, communication, and payments layer for AI agents. — `★9.9k` · `Python` · `#a2a` `#agent-communication` `#agent-orchestration`
+- [ChatTable](https://garyxie-ing.github.io/chattable/) — Open-source multi-agent roundtable UI: orchestrate GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models in one group chat with 21 customizable bilingual roles, speaking order and discussion export. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/Garyxie-ing/chattable) · `#multi-agent` `#orchestration` `#ai-chat`
 - [WorldMoney Board](https://worldmoney-board.apps.grok.bot/) — Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `#ai-agents` `#mcp` `#a2a`
 - [WAR ROOM](https://getwarroom.vercel.app/) — AI company for solo founders: an AI VP directs AI departments, with CEO approval for spending, publishing and legal steps. Paid, from $199/mo. We make WAR ROOM. AI-generated content; site visuals are a Simulated demo. — `#ai-agents` `#multi-agent` `#automation`
 
@@ -268,4 +269,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **106** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **107** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_

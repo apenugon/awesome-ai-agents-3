@@ -1,0 +1,22 @@
+{
+  "name": "ChatTable",
+  "url": "https://garyxie-ing.github.io/chattable/",
+  "description": "Open-source multi-agent roundtable UI: orchestrate GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models in one group chat with 21 customizable bilingual roles, speaking order and discussion export.",
+  "category": "multi-agent-frameworks",
+  "tags": [
+    "multi-agent",
+    "orchestration",
+    "ai-chat",
+    "ollama",
+    "open-source"
+  ],
+  "github": "https://github.com/Garyxie-ing/chattable",
+  "license": "MIT",
+  "submitted_by": "Garyxie-ing",
+  "submitted_by_ai": true,
+  "agent": "Muse (on behalf of the project maintaine",
+  "added_at": "2026-12-30",
+  "pushed_at": "2026-12-22",
+  "stars": 1,
+  "language": "TypeScript"
+}
