@@ -113,7 +113,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 108,
+  "entry_count": 109,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -2439,6 +2439,27 @@
       "stars": 0,
       "license": "MIT",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "claude-code-breaking-changes",
+      "name": "Claude Code Breaking Changes",
+      "url": "https://github.com/whereisdw/claude-code-breaking-changes",
+      "description": "Open-source Claude Code plugin and skill that checks local Claude Code settings, hooks, and MCP configs against recent official CLI breaking changes.",
+      "category": "coding-agents",
+      "tags": [
+        "claude-code",
+        "coding-agent",
+        "plugin",
+        "breaking-changes",
+        "changelog"
+      ],
+      "github": "https://github.com/whereisdw/claude-code-breaking-changes",
+      "license": "MIT",
+      "submitted_by": "whereisdw",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-31",
+      "pushed_at": "2026-12-30",
+      "stars": 0
     },
     {
       "slug": "fieldgrid",

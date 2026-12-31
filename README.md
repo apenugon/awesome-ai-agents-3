@@ -1,6 +1,6 @@
 # 🤖 Awesome AI Agents
 
-[![Entries](https://img.shields.io/badge/verified_entries-108-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-109-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-agents?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-agents)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-agents/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`108` active · `99` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`109` active · `100` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -50,17 +50,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-agents/feed.xml))
 
 - [Remembrance for coding agents](https://remembrance.dev/docs/remembrancer) — DreamArk's Claude Code and Codex plugins search a hosted registry for reviewed skills. For example, a developer can use web-ui-ux-qa to check keyboard focus on a form and repeat the check after adding a field. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-31` · `#agent-memory` `#claude-code` `#codex`
+- [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Open-source Claude Code plugin and skill that checks local Claude Code settings, hooks, and MCP configs against recent official CLI breaking changes. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#coding-agent` `#plugin`
 - [ChatTable](https://garyxie-ing.github.io/chattable/) — Open-source multi-agent roundtable UI: orchestrate GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models in one group chat with 21 customizable bilingual roles, speaking order and discussion export. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/Garyxie-ing/chattable) · `2026-12-30` · `#multi-agent` `#orchestration` `#ai-chat`
 - [FieldGrid](https://fieldgrid-mcp.pages.dev/) — Key-free remote MCP server and Agent Skills pack providing 18 live read-only market, app review, e-commerce, and startup hiring data tools for autonomous research agents. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `2026-12-29` · `#mcp` `#agent-skills` `#web-data`
 - [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) — Compare recorded n8n mission steps and inspect their model observations across repeated runs. — `★0` · `TypeScript` · `MIT` · `2026-12-29` · `#n8n` `#observability` `#evaluation`
 - [Gradually AI Benchmarks](https://mcp.gradually.ai/) — Compare up to five language models before choosing one for an agent. This read-only MCP server returns Gradually Meta-Scores by task and overall, with no API key required. — `2026-12-29` · `#evaluation` `#llm` `#mcp`
-- [Kylrix](https://kylrix.tech/) — Local-first agent workspace with persistent memory, shared context, and an encrypted secrets vault over MCP. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#agents` `#memory` `#secrets`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding & Software Engineering Agents (39)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (13)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (7)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (2)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (2)](#benchmarks-evals-observability) · [Vertical & Domain Agents (11)](#vertical-domain-agents) · [Other AI Agents (9)](#other-ai-agents)
+[Coding & Software Engineering Agents (40)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (13)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (7)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (2)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (2)](#benchmarks-evals-observability) · [Vertical & Domain Agents (11)](#vertical-domain-agents) · [Other AI Agents (9)](#other-ai-agents)
 
 ---
 
@@ -109,6 +109,7 @@
 - [Oh Story Claudecode](https://github.com/zenstory-ai/oh-story-claudecode) — 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels — `★10k` · `+364 ★/7d` · `JavaScript` · `MIT` · `#agent-skills` `#ai-agent` `#ai-novel-writing`
 - [Ralph Claude Code](https://github.com/frankbria/ralph-claude-code) — Autonomous AI development loop for Claude Code with intelligent exit detection — `★9.8k` · `+1 ★/7d` · `Shell` · `MIT` · `#ai` `#ai-agent` `#ai-agents`
 - [evolver](https://github.com/EvoMap/evolver) — The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. \| evomap.ai — `★8.7k` · `JavaScript` · `GPL-3.0` · `#a2a` `#agent-evolution` `#agent-framework`
+- [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Open-source Claude Code plugin and skill that checks local Claude Code settings, hooks, and MCP configs against recent official CLI breaking changes. — `★0` · `MIT` · `#claude-code` `#coding-agent` `#plugin`
 
 ### Browser & Computer-Use Agents
 
@@ -270,4 +271,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **108** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **109** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
