@@ -1,6 +1,6 @@
 # 🤖 Awesome AI Agents
 
-[![Entries](https://img.shields.io/badge/verified_entries-109-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-110-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-agents?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-agents)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-agents/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`109` active · `100` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`110` active · `100` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -51,16 +51,16 @@
 
 - [Remembrance for coding agents](https://remembrance.dev/docs/remembrancer) — DreamArk's Claude Code and Codex plugins search a hosted registry for reviewed skills. For example, a developer can use web-ui-ux-qa to check keyboard focus on a form and repeat the check after adding a field. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-31` · `#agent-memory` `#claude-code` `#codex`
 - [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Open-source Claude Code plugin and skill that checks local Claude Code settings, hooks, and MCP configs against recent official CLI breaking changes. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#coding-agent` `#plugin`
+- [Agentkit](https://agentkit.ai/) — Build a customer support agent that answers website visitors using help articles, documents and FAQs. — `2026-12-31` · `#customer-support` `#chatbot`
 - [ChatTable](https://garyxie-ing.github.io/chattable/) — Open-source multi-agent roundtable UI: orchestrate GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models in one group chat with 21 customizable bilingual roles, speaking order and discussion export. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/Garyxie-ing/chattable) · `2026-12-30` · `#multi-agent` `#orchestration` `#ai-chat`
 - [FieldGrid](https://fieldgrid-mcp.pages.dev/) — Key-free remote MCP server and Agent Skills pack providing 18 live read-only market, app review, e-commerce, and startup hiring data tools for autonomous research agents. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `2026-12-29` · `#mcp` `#agent-skills` `#web-data`
 - [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) — Compare recorded n8n mission steps and inspect their model observations across repeated runs. — `★0` · `TypeScript` · `MIT` · `2026-12-29` · `#n8n` `#observability` `#evaluation`
-- [Gradually AI Benchmarks](https://mcp.gradually.ai/) — Compare up to five language models before choosing one for an agent. This read-only MCP server returns Gradually Meta-Scores by task and overall, with no API key required. — `2026-12-29` · `#evaluation` `#llm` `#mcp`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding & Software Engineering Agents (40)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (13)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (7)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (2)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (2)](#benchmarks-evals-observability) · [Vertical & Domain Agents (11)](#vertical-domain-agents) · [Other AI Agents (9)](#other-ai-agents)
+[Coding & Software Engineering Agents (40)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (13)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (7)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (2)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (2)](#benchmarks-evals-observability) · [Vertical & Domain Agents (12)](#vertical-domain-agents) · [Other AI Agents (9)](#other-ai-agents)
 
 ---
 
@@ -183,6 +183,7 @@
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open clinical and nutrition agent skills (SKILL.md), zero-auth Streamable HTTP Remote MCP (12 read-only tools), 60 WHO Asia-Pacific calculators, 52 health quizzes, and 15-language reference directory. — `★7` · `+1 ★/7d` · `CC-BY-4.0` · `#healthcare` `#mcp` `#agent-skills`
 - [Autotouch AI](https://www.autotouch.ai/) — B2B outbound sales agent platform with AI Research Tables, 5-provider contact enrichment, multichannel sequences across email, LinkedIn and parallel dialer, unified inbox, and Connected Apps MCP. — `★0` · `MIT` · [GitHub](https://github.com/Autotouch-AI/autotouch-mcp) · `#sales` `#agents` `#b2b`
 - [FieldGrid](https://fieldgrid-mcp.pages.dev/) — Key-free remote MCP server and Agent Skills pack providing 18 live read-only market, app review, e-commerce, and startup hiring data tools for autonomous research agents. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `#mcp` `#agent-skills` `#web-data`
+- [Agentkit](https://agentkit.ai/) — Build a customer support agent that answers website visitors using help articles, documents and FAQs. — `#customer-support` `#chatbot`
 - [Airscale](https://airscale.io/) — B2B prospecting platform with AI research agents that build targeted prospect lists, find verified emails and phone numbers, and enrich leads from 30+ data providers. Includes a remote MCP server with 45 tools. — `#sales` `#agents` `#b2b`
 - [FirstSales](https://firstsales.io/) — AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers. — `#sales` `#ai-sdr` `#cold-email`
 - [Improvado AI Agent](https://improvado.io/products/ai-agent) — Hosted AI agent for enterprise marketing teams and agencies to query connected campaign data, compare performance across channels, and create reports. — `#marketing` `#analytics` `#reporting`
@@ -271,4 +272,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **109** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **110** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_

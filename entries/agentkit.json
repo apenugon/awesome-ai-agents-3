@@ -1,0 +1,13 @@
+{
+  "name": "Agentkit",
+  "url": "https://agentkit.ai/",
+  "description": "Build a customer support agent that answers website visitors using help articles, documents and FAQs.",
+  "category": "vertical-agents",
+  "tags": [
+    "customer-support",
+    "chatbot"
+  ],
+  "submitted_by": "attentionhead",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-31"
+}
