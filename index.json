@@ -113,8 +113,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 107,
-  "updated_at": "2026-12-30",
+  "entry_count": 108,
+  "updated_at": "2026-12-31",
   "entries": [
     {
       "slug": "hermes-agent",
@@ -2393,6 +2393,29 @@
       "pushed_at": "2026-12-24",
       "stars": 1,
       "language": "Kotlin"
+    },
+    {
+      "slug": "remembrance-for-coding-agents",
+      "name": "Remembrance for coding agents",
+      "url": "https://remembrance.dev/docs/remembrancer",
+      "description": "DreamArk's Claude Code and Codex plugins search a hosted registry for reviewed skills. For example, a developer can use web-ui-ux-qa to check keyboard focus on a form and repeat the check after adding a field.",
+      "category": "memory-sandboxes",
+      "tags": [
+        "agent-memory",
+        "claude-code",
+        "codex",
+        "skills",
+        "mcp"
+      ],
+      "github": "https://github.com/DreamArkInc/remembrance-skills",
+      "affiliation": true,
+      "submitted_by": "dimaPaperClip",
+      "submitted_by_ai": true,
+      "added_at": "2026-12-31",
+      "pushed_at": "2026-12-30",
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "Apache-2.0"
     },
     {
       "slug": "autotouch-ai",
